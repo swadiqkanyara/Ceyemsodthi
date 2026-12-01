@@ -496,14 +496,14 @@
 
     <!-- Top Highlighted Current Month Winner Box -->
     <div class="winner-highlight-box">
-        <h3>🏆 PREVIOUS MONTH'S DRAW WINNER (OCTOBER 2026 - 15TH DRAW)</h3>
-        <h2>🎉 DRAW NO. 3: MUSTHAQ A 🎉</h2>
+        <h3>🏆 THIS MONTH'S DRAW WINNER (NOVEMBER 2026 - 16TH DRAW)</h3>
+        <h2>🎉 DRAW NO. 6: SADIQ NAEEMI 🎉</h2>
     </div>
 
     <!-- Info Status Bar -->
     <div class="info-bar">
-        <span><span class="live-dot"></span>NOVEMBER 2026 16TH MONTH COLLECTION IN PROGRESS ⏳</span>
-        <span style="color: var(--live-color); font-size: 0.9rem;">● ACTIVE COLLECTION</span>
+        <span><span class="live-dot"></span>NOVEMBER 2026 16TH MONTH DRAW COMPLETED 🎉</span>
+        <span style="color: var(--live-color); font-size: 0.9rem;">● DRAW COMPLETED</span>
     </div>
 
     <!-- Stats Overview -->
@@ -585,12 +585,12 @@
         { name: "SALEEM G", paidNovember: true },                  // 4 ✅
         { name: "USMAN NIZAMI", paidNovember: true },             // 5 ✅
         { name: "SADIQ NAEEMI", paidNovember: true },              // 6 ✅
-        { name: "SHAMNA FATHIMA", paidNovember: false, customAmount: 55300 }, // 7 (Partial)
+        { name: "SHAMNA FATHIMA", paidNovember: true },            // 7 ✅
         { name: "MANSOOR USTHAD", paidNovember: true },           // 8 ✅
         { name: "MASHOOR P", paidNovember: true },                 // 9 ✅
         { name: "MUSTHAFA HIKAMI", paidNovember: true },           // 10 ✅
         { name: "RASHID P", paidNovember: true },                  // 11 ✅
-        { name: "HYDER UDDABETTU", paidNovember: false },           // 12
+        { name: "HYDER UDDABETTU", paidNovember: true },           // 12 ✅
         { name: "ASIF K", paidNovember: true },                    // 13 ✅
         { name: "HAMEED USTHAD", paidNovember: true },            // 14 ✅
         { name: "RASHID P", paidNovember: true },                  // 15 ✅
@@ -623,7 +623,7 @@
         13: "AUGUST WINNER", 
         14: "IBRAHIM / RAZI (17)",
         15: "MUSTHAQ A (3)",
-        16: "NOVEMBER DRAW PENDING"
+        16: "SADIQ NAEEMI (6)"
     };
 
     const memberContainer = document.getElementById('member-container');
@@ -672,10 +672,10 @@
             <div class="timeline-dot"></div>
             <p class="timeline-title">
                 MONTH ${m} — ${monthNames[m-1]} 
-                ${m === 16 ? '<span style="color:var(--live-color); font-weight:bold; margin-left:8px;">[🔴 LIVE DRAW]</span>' : ''}
+                ${m === 16 ? '<span style="color:var(--live-color); font-weight:bold; margin-left:8px;">[🏆 WINNER]</span>' : ''}
             </p>
             <p class="timeline-winner" style="font-weight: bold;">
-                ${m === 16 ? '⏳ ' : '🎉 '}${historicalWinners[m]}
+                🎉 ${historicalWinners[m]}
             </p>
         `;
         winnerContainer.appendChild(item);
